@@ -66,5 +66,5 @@ sistema.
 * Desenvolvedores(4): André de Luca, Caique Morelli, Luiz Miguel Bispo,
 Ricardo Fernandes.
 * Gerentes de projeto(3): Anthony Heimlich, Artur Lima, João Felipe Bezerra.
-## Equipamentos para convecção do aplicativo como computadores e softwares para
+Equipamentos para convecção do aplicativo como computadores e softwares para
 desenvolvimento.
