@@ -3,13 +3,15 @@ O projeto se baseia na elaboração de um sistema que
 armazene as comandas de um restaurante e controle a
 gerência de pedidos e produtos automaticamente.
 # Principais stakeholders
-Interno – Gestores
+## Interno –
+Gestores
 Gerente
-Externo – Fornecedores
+Clientes
+## Externo – 
+Fornecedores
 Garçons
 Cozinheiros
-Clientes
-Business case
+# Business case
 Despesas:
 Salário dos desenvolvedores e gerentes
 Para calcular as despesas iniciais levamos em conta quanto custaria ter 4
