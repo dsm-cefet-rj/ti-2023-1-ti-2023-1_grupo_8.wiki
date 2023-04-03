@@ -3,11 +3,11 @@ O projeto se baseia na elaboração de um sistema que
 armazene as comandas de um restaurante e controle a
 gerência de pedidos e produtos automaticamente.
 # Principais stakeholders
-## Stakeholders internos 
+## Internos 
 Gestores,
 Gerente,
 Clientes
-## Stakeholders externos 
+## Externos 
 Fornecedores,
 Garçons,
 Cozinheiros
