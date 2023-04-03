@@ -4,12 +4,12 @@ armazene as comandas de um restaurante e controle a
 gerência de pedidos e produtos automaticamente.
 # Principais stakeholders
 ## Stakeholders internos 
-Gestores
-Gerente
+Gestores,
+Gerente,
 Clientes
 ## Stakeholders externos 
-Fornecedores
-Garçons
+Fornecedores,
+Garçons,
 Cozinheiros
 # Business case
 Despesas:
