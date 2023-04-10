@@ -1,4 +1,4 @@
-# Plano de custos
+# Plano de Custos
 
 Utilizamos o valor Equipe-Hora para calcular os pacotes de trabalho
 
@@ -8,3 +8,17 @@ Para a reserva de contingência, pegamos 5 semanas para a equipe de desenvolvime
 
 ![image](https://user-images.githubusercontent.com/38147024/230985730-c6b94a2e-e502-4606-9bfe-553b51c1c3cb.png)
 
+
+# Plano de Qualidade
+
+## Padrões de Qualidade 
+
+O código deverá estar suficientemente claro, de modo que uma equipe totalmente diferente possa compreender e continuar o trabalho até então realizado. Para tal, os arquivos que compõem o software precisam estar em diretórios com nomes explicativos e as funcionalidades divididas adequadamente em módulos bem nomeados. Será feito um acompanhamento pelo GitHub focado na manutenção de um bom padrão de qualidade
+
+## Metas de Qualidade
+
+* Ter poucos erros
+* Seguir o tempo estipulado
+* Documentação atualizada
+* Ter todas as telas do projeto em pleno funcionamento
+* Comunicação bem estabelecida entre Front e Back end
