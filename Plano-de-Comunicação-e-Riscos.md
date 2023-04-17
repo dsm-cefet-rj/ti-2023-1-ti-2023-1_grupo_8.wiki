@@ -3,3 +3,7 @@
 
 # Plano de Riscos
 ## Estrutura Analítica dos Riscos
+![image](https://user-images.githubusercontent.com/38147024/232549298-452c523f-07a8-4853-8e0b-6b936f7607df.png)
+
+## Impactos
+![image](https://user-images.githubusercontent.com/38147024/232549339-55afa928-e3f3-43f2-868e-e0bf628b8d17.png)
