@@ -46,21 +46,9 @@ back-end e da fase de testagem dentro do cronograma de marcos previsto e se o
 produto estiver de acordo com os critérios de aceitação planejados.
 # Riscos do Projeto
 ## Os riscos do projeto definidos foram:
-* Clientes podem preferir fazer o pedido pessoalmente para o garçom por não
-querer ter o trabalho de por exemplo ficar colocando "hambúrguer sem
-salada, sem tomate, sem picles"
-* Clientes podem ter medo e não confiar que fazendo o pedido pelo sistema, o
-pedido vai vir com as especificações que eles colocaram.
-* O celular do cliente não consegue rodar o sistema liso e acaba travando e
-irritando o cliente.
-* Se o restaurante não tiver um bom Wi-Fi que suporte muitas pessoas ao
-mesmo tempo, vai depender do cliente gastar a sua propria internet, o que
-pode ser muito ruim para o estabelecimento, pois o cliente pode estar sem
-pacote de internet ou com uma conexão fraca.
-* Clientes idosos sem celular
-* É necessário possuir um celular compatível com a versão do sistema.
-Provavelmente celulares mais antigos poderiam não conseguir entrar no
-sistema.
+* Entrega não ocorrer dentro do prazo.
+* Falta de conhecimento técnico o suficiente para a implementação de features.
+* Desistência por parte do grupo de desenvolvimento, o que acarretaria no cancelamento do projeto
 # Recursos Disponíveis
 ## Funcionários:
 * Desenvolvedores(4): André de Luca, Caique Morelli, Luiz Miguel Bispo,
