@@ -22,4 +22,3 @@ O código deverá estar suficientemente claro, de modo que uma equipe totalmente
 * Documentação atualizada
 * Ter todas as telas do projeto em pleno funcionamento
 * Comunicação bem estabelecida entre Front e Back end
-![image](https://user-images.githubusercontent.com/38147024/234073323-d2347bed-6e02-40b4-a411-b1f8fd769c43.png)
