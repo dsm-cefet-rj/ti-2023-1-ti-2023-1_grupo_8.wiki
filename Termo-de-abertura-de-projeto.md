@@ -16,9 +16,9 @@ Despesas:
 Salário dos desenvolvedores e gerentes
 Para calcular as despesas iniciais levamos em conta quanto custaria ter 4
 desenvolvedores e 3 gerentes.
-O gasto com os desenvolvedores será de R$2000,00 × 4 = R$8.000,00.
-O gasto com os gerentes do projeto será de R$2.500,00 × 3 = R$7.500,00.
-Portanto os gastos mensais serão de R$15.500,00.
+O gasto com os desenvolvedores será de R$330,00 × 4 = R$1.320,00.
+O gasto com os gerentes do projeto será de R$350,00 × 3 = R$1.050,00.
+Portanto os gastos mensais serão de R$2.370,00.
 # Riscos:
 * Demandar um custo maior do que o esperado.
 * Segurança dos dados do cliente.
