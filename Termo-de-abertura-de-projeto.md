@@ -30,8 +30,17 @@ Portanto os gastos mensais serão de R$2.370,00.
 * Acompanhamento da disponibilidade de mesas.
 * Mercado pouco explorado.
 # Cronograma de Marcos
-* 26/03/23 - Entrega da prototipagem do aplicativo
-* 26/03/23 - Entrega do esboço das telas do aplicativo
+* 13/03/23 - Inicio da iniciação do projeto
+* 29/03/23 - Término da iniciação do projeto
+* 29/03/23 - Inicio do pré-desenvolvimento do projeto
+* 03/04/23 - Término do pré-desenvolvimento do projeto
+* 03/04/23 - Inicio do FrontEnd do projeto
+* 09/05/23 - Término do FrontEnd do projeto
+* 09/05/23 - Inicio do BackEnd do projeto
+* 20/06/23 - Término do BackEnd do projeto
+* 20/06/23 - Inicio da Finalização do projeto
+* 27/07/23 - Término do projeto
+
 # Critérios de Aceitação
 ## Os critérios para aceitação do projeto definidos foram:
 * Possibilidade de cadastro de usuários na plataforma.
