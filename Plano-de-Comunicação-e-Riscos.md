@@ -9,3 +9,5 @@
 ![image](https://user-images.githubusercontent.com/38147024/232549339-55afa928-e3f3-43f2-868e-e0bf628b8d17.png)
 
 ## Análise Quantitativa de Riscos
+![image](https://user-images.githubusercontent.com/38147024/234078913-89d20e27-73b5-4fb6-bc0d-3927c080c455.png)
+![image](https://user-images.githubusercontent.com/38147024/234078946-0f129c54-6d67-41de-b1e8-137a8a3f8fd9.png)
