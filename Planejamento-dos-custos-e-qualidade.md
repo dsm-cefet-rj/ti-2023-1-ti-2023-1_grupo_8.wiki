@@ -2,7 +2,7 @@
 
 Utilizamos o valor Equipe-Hora para calcular os pacotes de trabalho
 
-![image](https://user-images.githubusercontent.com/38147024/230984340-95de536f-f661-4c93-a1ee-964d8a123912.png)
+![image](https://user-images.githubusercontent.com/38147024/234071801-1af5bfb3-9234-4bc2-ad97-1b2ebc74ab25.png)
 
 Para a reserva de contingência, pegamos 5 semanas para a equipe de desenvolvimento corrigir algum erro ocasionado por alguma eventualidade durante o projeto. A linha de base foi calculada somando os pacotes de trabalho com a reserva de contingência. Para calcular o valor da reserva de gerência foram pegos 5% (média praticada no mercado) do valor da linha de base. Com o somatório dos gastos, chegamos no valor do orçamento do projeto
 
