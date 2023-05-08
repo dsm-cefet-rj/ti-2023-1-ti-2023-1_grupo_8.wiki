@@ -12,7 +12,10 @@ Fornecedores,
 Garçons,
 Cozinheiros
 # Business case
-Despesas:
+## Sumário do negócio 
+No ramo alimentício, proporcionar uma maior agilidade no atendimento ao cliente é um fator essencial para um negócio bem sucedido. Nosso projeto tem como objetivo tornar a realização de pedidos mais eficiente, proporcionando uma melhor experiência ao cliente, tendo em vista a possibilidade de montagem do pedido conforme o gosto do cliente, além de claro, ajudar na organização do restaurante contratante.
+
+## Despesas:
 Salário dos desenvolvedores e gerentes
 Para calcular as despesas iniciais levamos em conta quanto custaria ter 4
 desenvolvedores e 3 gerentes.
