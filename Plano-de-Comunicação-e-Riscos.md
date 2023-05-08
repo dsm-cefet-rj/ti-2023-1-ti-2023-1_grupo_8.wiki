@@ -10,6 +10,6 @@
 ![image](https://user-images.githubusercontent.com/38147024/236852298-5bb24a24-8e84-43de-af5a-4fd5888779ab.png)
 
 
-## Análise Analítica de Riscos
+## Análise Qualitativa de Riscos
 ![image](https://user-images.githubusercontent.com/38147024/234078913-89d20e27-73b5-4fb6-bc0d-3927c080c455.png)
 ![image](https://user-images.githubusercontent.com/38147024/234078946-0f129c54-6d67-41de-b1e8-137a8a3f8fd9.png)
