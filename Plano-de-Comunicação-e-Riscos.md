@@ -1,5 +1,5 @@
 # Plano de Comunicação
-![image](https://user-images.githubusercontent.com/38147024/232548808-7f434d21-5035-4dcb-a49e-fa10db97703d.png)
+![image](https://user-images.githubusercontent.com/38147024/236857886-768c92fe-74a6-4469-951f-0a0c8665334a.png)
 
 # Plano de Riscos
 ## Estrutura Analítica dos Riscos
