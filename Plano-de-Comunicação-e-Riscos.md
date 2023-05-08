@@ -7,6 +7,8 @@
 
 ## Impactos
 ![image](https://user-images.githubusercontent.com/38147024/232549339-55afa928-e3f3-43f2-868e-e0bf628b8d17.png)
+![image](https://user-images.githubusercontent.com/38147024/236852298-5bb24a24-8e84-43de-af5a-4fd5888779ab.png)
+
 
 ## Análise Quantitativa de Riscos
 ![image](https://user-images.githubusercontent.com/38147024/234078913-89d20e27-73b5-4fb6-bc0d-3927c080c455.png)
