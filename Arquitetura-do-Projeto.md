@@ -9,7 +9,7 @@ Para finalização do projeto foram feitas as seguintes observações nas arquit
 # Arquitetura As-is
 O estilo arquitetural em camadas é organizado hierarquicamente, cada camada oferecendo serviço a camada acima dela e servindo como cliente da camada inferior
 
-Lista de componentes sugeridos:
+**Lista de componentes sugeridos:
 
 | componentes  | Responsabilidade |
 | ------------- | ------------- |
@@ -17,7 +17,7 @@ Lista de componentes sugeridos:
 | routes  | Responsavel por fazer a conexão do front com o back  |
 | Models | Definir os atributos as entidades da aplicação |
 | Pages  | Diferentes visuais para cada pagina da aplicação |
-| Components  | Componentes para facilitar a renderização quando necessario  |
+| Components  | Componentes para facilitar a renderização quando necessario  |**
 
 # Arquitetura To-Be
  
