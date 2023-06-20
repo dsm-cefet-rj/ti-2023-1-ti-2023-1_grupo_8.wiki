@@ -6,7 +6,7 @@ Para finalização do projeto foram feitas as seguintes observações nas arquit
 # Sugestões para melhora de Performance e Segurança da aplicação
 
 # Arquitetura As-is
-Lista de componentes:
+Lista de componentes sugeridos:
 
 | componentes  | Responsabilidade |
 | ------------- | ------------- |
