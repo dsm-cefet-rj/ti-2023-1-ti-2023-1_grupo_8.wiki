@@ -3,6 +3,8 @@
 # Arquitetura As-is
 O estilo arquitetural em camadas é organizado hierarquicamente, cada camada oferecendo serviço a camada acima dela e servindo como cliente da camada inferior
 
+# Padrões de software utilizados
+
 ## Front-End
 
 ![Front drawio (3)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/94737ae9-469c-4780-8287-9fbcee4130ce)
@@ -29,7 +31,10 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 ![DiagramaModificado drawio (1)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/2a225562-18d9-4c6e-b068-25c0f09e4846)
 
 
-# Padrões de software utilizados
+
+# Padrões de software sugeridos:
+
+***Command**: 
 
 
 # Sugestões para melhoria de Performance e Segurança da aplicação
