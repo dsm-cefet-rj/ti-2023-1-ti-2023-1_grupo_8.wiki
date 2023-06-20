@@ -11,7 +11,11 @@ Para finalização do projeto foram feitas as seguintes observações nas arquit
 # Arquitetura As-is
 O estilo arquitetural em camadas é organizado hierarquicamente, cada camada oferecendo serviço a camada acima dela e servindo como cliente da camada inferior
 
+## Front-End
 
+![Front drawio (2)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/1783f80b-c865-4e9d-aa65-e19b1d4f7eb0)
+
+## Back-End
 
 ![backend](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/72f5c41d-dee4-4df5-82c6-4dd194cae909)
 
