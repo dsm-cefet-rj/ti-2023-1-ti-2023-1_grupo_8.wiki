@@ -35,7 +35,7 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 # Sugestões para melhoria de Performance e Segurança da aplicação
 
 ## Performance:
-Usar componentes mais efetivamente : Evitar usar componentes obsoletos como 
+Usar componentes mais efetivamente : Evitar usar componentes obsoletos como os que armazenam pedidos já concluídos
 
 ## Segurança: 
 Adicionar mais formas de tratar erros no Back-end : Não existem formas efetivas de tratar eventuais erros no Back-end em caso de erro, seria mais efetivo criar múltiplos casos de erro, como o 404 quando o erro é sobre não encontrar o que foi requisitado.
