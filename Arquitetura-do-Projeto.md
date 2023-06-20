@@ -8,4 +8,5 @@ Para finalização do projeto foram feitas as seguintes observações nas arquit
 # Arquitetura As-is
 
 # Arquitetura To-Be
+ 
 
