@@ -3,11 +3,12 @@ Para finalização do projeto foram feitas as seguintes observações nas arquit
 
 # Padrões de software utilizados
 
-O estilo arquitetural em camadas é organizado hierarquicamente, cada camada oferecendo serviço a camada acima dela e servindo como cliente da camada inferior
 
 # Sugestões para melhora de Performance e Segurança da aplicação
 
 # Arquitetura As-is
+O estilo arquitetural em camadas é organizado hierarquicamente, cada camada oferecendo serviço a camada acima dela e servindo como cliente da camada inferior
+
 Lista de componentes sugeridos:
 
 | componentes  | Responsabilidade |
