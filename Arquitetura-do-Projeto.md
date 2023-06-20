@@ -127,6 +127,7 @@ Fazer uma estrutura na organização do código como essa:
 * Remover componentes obsoletos : Evitar usar componentes obsoletos como os que armazenam pedidos já concluídos, ocupando espaço quando não tem uso efetivo.
 * Mover componentes específicos para locais com menor acesso: Deixar componentes mais específicos como consultar uma Mesa específica dentro de um mesmo local, fora da rota que todas operações passam ajuda na velocidade do sistema.
 * APIs não são muito úteis para itens específicos: APIs que são usadas para um item específico tendem a ajudar a maior parte do sistema, logo torná-la mais acessível ajuda na performance. 
+* Utilizar paginação: Se o endpoint /cardapio por exemplo, retornar uma grande quantidade de dados, considere implementar paginação para limitar a quantidade de resultados retornados por vez. Isso pode melhorar o desempenho da consulta e reduzir a carga no servidor e na rede.
 
 ### Segurança: 
 * Adicionar mais formas de tratar erros no Back-end : Não existem formas efetivas de tratar eventuais erros no Back-end em caso de erro, seria mais efetivo criar múltiplos casos de erro, como o 404 quando o erro é sobre não encontrar o que foi requisitado.
