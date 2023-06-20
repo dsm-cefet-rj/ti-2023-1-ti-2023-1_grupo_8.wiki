@@ -31,11 +31,11 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 ![DiagramaModificado drawio (1)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/2a225562-18d9-4c6e-b068-25c0f09e4846)
 
 
-
 # Padrões de software sugeridos:
 
 * **Command**: A fila de pedidos a ser feita pela cozinha pode ser implementada utilizando o padrão Command. Cada pedido gera um comando, fazendo o pedido entrar na fila, onde o primeiro pedido a ser feito é o primeiro a ser atendido. Na cozinha, deve existir um comando que libere o pedido quando estiver pronto, gerando uma atualização no status do pedido.
-
+* **Strategy**: As diferentes formas de pagamento podem utilizar o padrão Strategy, criando subclasses intercambiáveis com diferentes lógicas para um mesmo processo. A lógica para pagamento via cartão poderia ter uma lógica para verificar se o cliente informou os dados do cartão ao criar a conta  e  , se precisar, pedir os dados do cartão; o pagamento por Pix geraria um QR Code e a verificação automática de pagamento e o pagamento em dinheiro poderia calcular o troco possível para valores comuns (com cédulas de 10,20 e 50 reais, por exemplo).
+* **Adapter**: O Adapter pode ser utilizado para simplificar as interações com os objetos a partir da criação de serviços de manipulação para cada tipo de dado, evitando a interação direta com o banco de dados. Assim, cada serviço criado pode cuidar de etapas como a consulta ou a atualização, usando qualquer lógica – simples ou complexa. Assim, as partes da aplicação que precisassam usar um recurso específico usam da mesma interface.
 
 # Sugestões para melhoria de Performance e Segurança da aplicação
 
