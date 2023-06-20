@@ -1,12 +1,4 @@
 # Arquitetura do Projeto
-Para finalização do projeto foram feitas as seguintes observações nas arquitetura do projeto:
-
-# Padrões de software utilizados
-
-
-# Sugestões para melhoria de Performance e Segurança da aplicação
-
-
 
 # Arquitetura As-is
 O estilo arquitetural em camadas é organizado hierarquicamente, cada camada oferecendo serviço a camada acima dela e servindo como cliente da camada inferior
@@ -36,5 +28,10 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 
 ![DiagramaModificado drawio (1)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/2a225562-18d9-4c6e-b068-25c0f09e4846)
 
- Segurança: Senha/Dois fatores
 
+# Padrões de software utilizados
+
+
+# Sugestões para melhoria de Performance e Segurança da aplicação
+
+ Segurança: Senha/Dois fatores
