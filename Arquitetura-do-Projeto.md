@@ -34,7 +34,7 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 
 # Padrões de software sugeridos:
 
-***Command**: 
+* **Command**: 
 
 
 # Sugestões para melhoria de Performance e Segurança da aplicação
