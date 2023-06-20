@@ -34,4 +34,10 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 
 # Sugestões para melhoria de Performance e Segurança da aplicação
 
- Segurança: Senha/Dois fatores
+## Performance:
+** Usar componentes mais efetivamente ** : Evitar usar componentes obsoletos como 
+
+## Segurança: 
+** Adicionar mais formas de tratar erros no Back-end** : Não existem formas efetivas de tratar eventuais erros no Back-end em caso de erro, seria mais efetivo criar múltiplos casos de erro, como o 404 quando o erro é sobre não encontrar o que foi requisitado.
+** Fazer uso de Login com senha ** : Adiciona uma camada a mais de segurança aos dados dos usuários.
+** Usar senha de dois Fatores **: Melhora ainda mais a segurança em conjunto com a primeira sugestão.
