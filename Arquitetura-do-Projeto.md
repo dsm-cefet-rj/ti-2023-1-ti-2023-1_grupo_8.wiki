@@ -11,13 +11,13 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 
 **Lista de componentes sugeridos:**
 
-**| componentes  | Responsabilidade |**
-**| ------------- | ------------- |**
-**| Index  | Renderizar a pagina principal e a aplicação |**
-**| routes  | Responsavel por fazer a conexão do front com o back  |**
-**| Models | Definir os atributos as entidades da aplicação |**
-**| Pages  | Diferentes visuais para cada pagina da aplicação |**
-**| Components  | Componentes para facilitar a renderização quando necessario  | **
+| componentes  | Responsabilidade |
+| ------------- | ------------- |
+| Index  | Renderizar a pagina principal e a aplicação |
+| routes  | Responsavel por fazer a conexão do front com o back  |
+| Models | Definir os atributos as entidades da aplicação |
+| Pages  | Diferentes visuais para cada pagina da aplicação |
+| Components  | Componentes para facilitar a renderização quando necessario  | 
 
 # Arquitetura To-Be
  
