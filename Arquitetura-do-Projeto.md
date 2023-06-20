@@ -13,8 +13,7 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 
 ## Front-End
 
-![Front drawio (2)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/8c60a94b-d04f-43a4-a3e4-09e71ec3b712)
-
+![Front drawio (3)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/94737ae9-469c-4780-8287-9fbcee4130ce)
 
 ## Back-End
 
