@@ -17,7 +17,7 @@ Lista de componentes sugeridos:
 | routes  | Responsavel por fazer a conexão do front com o back  |
 | Models | Definir os atributos as entidades da aplicação |
 | Pages  | Diferentes visuais para cada pagina da aplicação |
-| Componets  | Componentes para facilitar a renderização quando necessario  |
+| Components  | Componentes para facilitar a renderização quando necessario  |
 
 # Arquitetura To-Be
  
