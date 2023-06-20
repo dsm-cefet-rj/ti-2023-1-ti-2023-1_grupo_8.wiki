@@ -5,7 +5,44 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 
 Para detectar os estilos arquiteturais, o projeto foi analisado nos seguintes pontos de vista: integração com o banco de dados, integração entre os componentes do sistema e o usuário final (Cliente e Servidor), acoplamento de software (MVC).
 
-O sistema está dividido em back-end e front-end. O front-end será localizado em um servidor e será entregue ao cliente, configurando um estilo arquitetural do tipo Layered: o Client-Server. Neste estilo, o cliente requisita o site para o servidor - que interpreta a requisição – e devolve todo o código para ser executado na máquina do cliente. Por sua vez, o front-end pode requisitar ao back-end diversas informações, sendo utilizado como um recurso e devolvendo as informações ao front-end em forma de JSON
+O sistema está dividido em back-end e front-end. O front-end será localizado em um servidor e será entregue ao cliente, configurando um estilo arquitetural do tipo Layered: o Client-Server. Neste estilo, o cliente requisita o site para o servidor - que interpreta a requisição – e devolve todo o código para ser executado na máquina do cliente. Por sua vez, o front-end pode requisitar ao back-end diversas informações, sendo utilizado como um recurso e devolvendo as informações ao front-end em forma de JSON.
+
+## Organização dos módulos
+### Camada de visão:
+* frontend/src/pages/AddMesa.js
+* frontend/src/pages/AllMesas.js
+* frontend/src/pages/CardapioMesa.js
+* frontend/src/pages/DetailsMesa.js
+* frontend/src/pages/Cozinha.js
+* frontend/src/pages/EditMesas.js
+* frontend/src/pages/ExibeMesa.js
+* frontend/src/pages/ExibePedidosConcluidos.js
+* frontend/src/pages/PedidoMesa.js
+* frontend/src/pages/TelaGarcom.js
+* frontend/src/pages/Home/index.js
+* frontend/src/pages/Cardapio/index.js
+* frontend/src/components/CheckButton.js
+* frontend/src/components/CheckButton2.js
+* frontend/src/components/shared/DeleteConfirmation.js
+* frontend/src/components/shared/Layout.js
+
+### Camada de Controller:
+* frontend/src/features/store.js
+* frontend/src/features/mesas/itemslice.js
+* frontend/src/features/mesas/mesaslice.js
+* frontend/src/features/mesas/pedidoslice.js
+* frontend/src/features/exibepedido/exibepedidoslice.js
+
+* backend/routes/cardapio.js
+* backend/routes/index.js
+* backend/routes/mesas.js
+* backend/routes/pedidos.js
+
+### Camada de Modelo:
+* backend/models/cardapio.js
+* backend/models/mesas.js
+* backend/models/pedidos.js
+
 
 ### Front-End
 
