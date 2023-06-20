@@ -9,7 +9,7 @@ Para finalização do projeto foram feitas as seguintes observações nas arquit
 # Arquitetura As-is
 O estilo arquitetural em camadas é organizado hierarquicamente, cada camada oferecendo serviço a camada acima dela e servindo como cliente da camada inferior
 
-**Lista de componentes sugeridos:**
+## Lista de componentes sugeridos:
 
 | componentes  | Responsabilidade |
 | ------------- | ------------- |
