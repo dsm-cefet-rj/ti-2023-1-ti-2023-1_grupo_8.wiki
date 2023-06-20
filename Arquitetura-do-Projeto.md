@@ -53,7 +53,7 @@ O sistema está dividido em back-end e front-end. O front-end será localizado e
 ![backend](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/72f5c41d-dee4-4df5-82c6-4dd194cae909)
 
 
-### Lista de componentes sugeridos:
+### Lista de componentes:
 
 | componentes  | Responsabilidade |
 | ------------- | ------------- |
@@ -74,6 +74,48 @@ O sistema está dividido em back-end e front-end. O front-end será localizado e
 * **Command**: A fila de pedidos a ser feita pela cozinha pode ser implementada utilizando o padrão Command. Cada pedido gera um comando, fazendo o pedido entrar na fila, onde o primeiro pedido a ser feito é o primeiro a ser atendido. Na cozinha, deve existir um comando que libere o pedido quando estiver pronto, gerando uma atualização no status do pedido.
 * **Strategy**: As diferentes formas de pagamento podem utilizar o padrão Strategy, criando subclasses intercambiáveis com diferentes lógicas para um mesmo processo. A lógica para pagamento via cartão poderia ter uma lógica para verificar se o cliente informou os dados do cartão ao criar a conta  e  , se precisar, pedir os dados do cartão; o pagamento por Pix geraria um QR Code e a verificação automática de pagamento e o pagamento em dinheiro poderia calcular o troco possível para valores comuns (com cédulas de 10,20 e 50 reais, por exemplo).
 * **Adapter**: O Adapter pode ser utilizado para simplificar as interações com os objetos a partir da criação de serviços de manipulação para cada tipo de dado, evitando a interação direta com o banco de dados. Assim, cada serviço criado pode cuidar de etapas como a consulta ou a atualização, usando qualquer lógica – simples ou complexa. Assim, as partes da aplicação que precisassam usar um recurso específico usam da mesma interface.
+
+### Componentes sugeridos para melhoria
+
+Controllers: Processam solicitações e geram respostas. Indispensável para analisar dados de entrada recebidos por solicitação, encaminhar aos modelos, incorporar os resultados dos modelos nas visualizações , gerando as respostas de saída.
+
+Camada de DAO: A camada de DAO no back-end separaria a lógica de acesso a dados, auxiliando na complexidade do sistema de armazenamento. Isso facilita ao reuso de código, promove a separação de responsabilidades e melhora a eficiência dos testes do sistema.
+
+Services: Os services no backend encapsulam a lógica de negócios, facilitando a separação de responsabilidades e a reutilização de código. Eles auxiliam os testes unitários e fornecem uma interface coesa para as operações relacionadas a um domínio.
+
+### Sugestão para organização do código:
+Fazer uma estrutura na organização do código como essa:
+
+- pages/AddItem/index.js
+
+- pages/AddMesa.js/index.js
+
+- pages/AllMesas/index.js
+
+- pages/AllMesas/styles.css
+
+- pages/CardapioMesa/index.js
+
+- pages/CardapioMesa/styles.css
+
+- pages/Cozinha/index.js
+
+- pages/DetailsMesa/index.js
+
+- pages/EditMesas/index.js
+
+- pages/ExibeMesa/index.js
+
+- pages/ExibeMesa/styles.css
+
+- pages/ExibePedidosConcluido/index.js
+
+- pages/ExibePedidosConcluido/styles.css
+
+- pages/PedidoMesa/index.js
+
+- pages/PedidoMesa/styles.css
+
 
 ## Sugestões para melhoria de Performance e Segurança da aplicação
 
