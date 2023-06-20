@@ -69,7 +69,7 @@ O sistema está dividido em back-end e front-end. O front-end será localizado e
 
 ![DiagramaModificado drawio (2)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/67294fce-fa47-431b-82ca-c406c4204295)
 
-### Front-End:
+### Back-End:
 
 ![Back_Modificado drawio (2)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_8/assets/54731845/137e56e0-571c-41bd-8ca5-b89c716d664b)
 
