@@ -34,7 +34,7 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 
 # Padrões de software sugeridos:
 
-* **Command**: 
+* **Command**: A fila de pedidos a ser feita pela cozinha pode ser implementada utilizando o padrão Command. Cada pedido gera um comando, fazendo o pedido entrar na fila, onde o primeiro pedido a ser feito é o primeiro a ser atendido. Na cozinha, deve existir um comando que libere o pedido quando estiver pronto, gerando uma atualização no status do pedido.
 
 
 # Sugestões para melhoria de Performance e Segurança da aplicação
