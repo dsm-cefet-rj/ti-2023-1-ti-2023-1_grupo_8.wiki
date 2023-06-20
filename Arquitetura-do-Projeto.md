@@ -40,11 +40,11 @@ O estilo arquitetural em camadas é organizado hierarquicamente, cada camada ofe
 # Sugestões para melhoria de Performance e Segurança da aplicação
 
 ## Performance:
-*Remover componentes obsoletos : Evitar usar componentes obsoletos como os que armazenam pedidos já concluídos, ocupando espaço quando não tem uso efetivo.
-*Mover componentes específicos para locais com menor acesso: Deixar componentes mais específicos como consultar uma Mesa específica dentro de um mesmo local, fora da rota que todas operações passam ajuda na velocidade do sistema.
-*APIs não são muito úteis para itens específicos: APIs que são usadas para um item específico tendem a ajudar a maior parte do sistema, logo torná-la mais acessível ajuda na performance. 
+* Remover componentes obsoletos : Evitar usar componentes obsoletos como os que armazenam pedidos já concluídos, ocupando espaço quando não tem uso efetivo.
+* Mover componentes específicos para locais com menor acesso: Deixar componentes mais específicos como consultar uma Mesa específica dentro de um mesmo local, fora da rota que todas operações passam ajuda na velocidade do sistema.
+* APIs não são muito úteis para itens específicos: APIs que são usadas para um item específico tendem a ajudar a maior parte do sistema, logo torná-la mais acessível ajuda na performance. 
 
 ## Segurança: 
-*Adicionar mais formas de tratar erros no Back-end : Não existem formas efetivas de tratar eventuais erros no Back-end em caso de erro, seria mais efetivo criar múltiplos casos de erro, como o 404 quando o erro é sobre não encontrar o que foi requisitado.
-*Fazer uso de Login com senha : Adiciona uma camada a mais de segurança aos dados dos usuários.
-*Usar senha de dois Fatores : Melhora ainda mais a segurança em conjunto com a primeira sugestão.
+* Adicionar mais formas de tratar erros no Back-end : Não existem formas efetivas de tratar eventuais erros no Back-end em caso de erro, seria mais efetivo criar múltiplos casos de erro, como o 404 quando o erro é sobre não encontrar o que foi requisitado.
+* Fazer uso de Login com senha : Adiciona uma camada a mais de segurança aos dados dos usuários.
+* Usar senha de dois Fatores : Melhora ainda mais a segurança em conjunto com a primeira sugestão.
