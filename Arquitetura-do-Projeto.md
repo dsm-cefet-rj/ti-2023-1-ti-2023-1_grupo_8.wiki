@@ -6,6 +6,15 @@ Para finalização do projeto foram feitas as seguintes observações nas arquit
 # Sugestões para melhora de Performance e Segurança da aplicação
 
 # Arquitetura As-is
+Lista de componentes:
+
+| componentes  | Responsabilidade |
+| ------------- | ------------- |
+| Index  | Renderizar a pagina principal e a aplicação |
+| routes  | Responsavel por fazer a conexão do front com o back  |
+| Models | Definir os atributos as entidades da aplicação |
+| Pages  | Diferentes visuais para cada pagina da aplicação |
+| Componets  | Componentes para facilitar a renderização quando necessario  |
 
 # Arquitetura To-Be
  
